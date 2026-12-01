@@ -1,0 +1,9 @@
+node_modules/
+dist/
+artifacts/
+.env*
+.devvit/
+.openai/
+*.tar.gz
+*.zip
+*.log

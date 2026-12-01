@@ -1,0 +1,131 @@
+/* The Reddit host chooses the outer view; the game fills that viewport. */
+.reddit-game, .reddit-game body { width: 100%; height: 100%; }
+.reddit-game body { height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+.reddit-game .site-header { height: 52px; flex: 0 0 52px; }
+.reddit-game .nav-wrap { max-width: none; padding-inline: 20px; }
+.reddit-game .brand { font-size: 27px; }
+.reddit-game .brand-caption, .reddit-game .intro { display: none; }
+.reddit-game .page-wrap {
+  width: 100%; max-width: none; margin: 0; padding: 10px 14px 0;
+  display: flex; flex: 1; flex-direction: column; min-height: 0;
+}
+.reddit-game .game-layout {
+  width: 100%; max-width: none; margin: 0; flex: 1; min-height: 0;
+  grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 8px;
+}
+.reddit-game .game-card {
+  width: 100%; height: 100%; min-height: 0; display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(330px, 390px);
+  grid-template-rows: 48px 72px minmax(0, 1fr) 42px 4px;
+  grid-template-areas: 'top top' 'heading tray' 'board tray' 'context tray' 'progress progress';
+}
+.reddit-game .game-topbar { grid-area: top; height: auto; padding-inline: 20px; font-size: 14px; }
+.reddit-game .board-header { grid-area: heading; padding: 12px 12px 0; }
+.reddit-game .board-header .puzzle-label { display: none; }
+.reddit-game .board-header h2 { margin: 0; font-size: 26px; }
+.reddit-game .board-header p { display: block; font-size: 14px; margin-top: 5px; }
+.reddit-game .board-shell {
+  grid-area: board; width: 100%; height: 100%; max-width: none;
+  min-height: 0; margin: 0; aspect-ratio: auto; container-type: size;
+}
+.reddit-game .board {
+  inset: auto; left: 50%; top: 50%;
+  width: min(100cqw, calc(100cqh * 420 / 323), 680px); height: auto; aspect-ratio: 420 / 323;
+  transform: translate(-50%, -50%);
+  container-type: inline-size;
+}
+.reddit-game .tile { font-size: clamp(16px, 7cqw, 32px); }
+.reddit-game .context-hint { grid-area: context; margin: 0; min-height: 0; font-size: 14px; padding: 5px 14px; }
+.reddit-game .tray-section {
+  grid-area: tray; min-width: 0; border-top: 0; border-left: 1px solid var(--line);
+  padding: 20px 18px 0; display: flex; flex-direction: column; justify-content: center;
+}
+.reddit-game .tray-heading { margin-bottom: 12px; }
+.reddit-game .tray-heading h3, .reddit-game .tray-heading > span { font-size: 14px; }
+.reddit-game .tray { gap: 6px; }
+.reddit-game .tray-slot { max-width: none; }
+.reddit-game .tray-slot.filled { font-size: 24px; }
+.reddit-game .word-builder { margin-top: 18px; min-height: 60px; gap: 8px; }
+.reddit-game .word-draft { font-size: 24px; }
+.reddit-game .draft-placeholder { font-size: 14px; }
+.reddit-game .submit-row { min-height: 64px; gap: 8px; }
+.reddit-game .submit-row > span { font-size: 14px; }
+.reddit-game .submit-row .primary-button { min-height: 48px; padding-inline: 18px; font-size: 15px; }
+.reddit-game .game-tools { margin-top: 20px; padding-block: 12px; min-height: 68px; gap: 15px; flex-wrap: wrap; }
+.reddit-game .tool-button { font-size: 14px; min-height: 40px; }
+.reddit-game .daily-limit { width: 100%; margin: 0; font-size: 12px; text-align: center; }
+.reddit-game .game-progress { grid-area: progress; height: 4px; }
+.reddit-game .sidebar { min-width: 0; }
+.reddit-game .words-card { padding: 10px 16px; display: flex; align-items: center; gap: 16px; }
+.reddit-game .side-heading { flex: 0 0 auto; margin: 0; gap: 8px; }
+.reddit-game .side-heading h3 { font-size: 14px; }
+.reddit-game .word-list { display: flex; flex-wrap: nowrap; overflow-x: auto; max-height: none; min-width: 0; }
+.reddit-game .word-chip { flex: 0 0 auto; font-size: 13px; }
+.reddit-game .words-empty { padding: 0; }
+.reddit-game .words-empty p { font-size: 13px; }
+.reddit-game .site-footer { max-width: none; width: 100%; margin: 0; padding: 6px 2px; min-height: 32px; flex: 0 0 auto; }
+.reddit-game .site-footer > div { gap: 18px; }
+.reddit-game .site-footer button { min-height: 24px; font-size: 12px; }
+.reddit-game #environment-note { display: none; }
+
+/* One stacked mobile layout; wider viewports use the desktop layout above. */
+@media (max-width: 899px) {
+  .reddit-game .site-header { height: 48px; flex-basis: 48px; }
+  .reddit-game .nav-wrap { padding-inline: 12px; }
+  .reddit-game .brand { font-size: 25px; gap: 6px; }
+  .reddit-game .brand-mark { width: 28px; }
+  .reddit-game .page-wrap { padding: 8px 10px 0; }
+  .reddit-game .game-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 42px 38px minmax(0, 1fr) 32px auto 4px;
+    grid-template-areas: 'top' 'heading' 'board' 'context' 'tray' 'progress';
+  }
+  .reddit-game .game-topbar { font-size: 13px; padding-inline: 14px; }
+  .reddit-game .board-header { padding: 7px 12px 0; }
+  .reddit-game .board-header h2 { font-size: 23px; }
+  .reddit-game .board-header p { display: none; }
+  .reddit-game .context-hint { font-size: 12px; padding: 3px 12px; line-height: 1.3; }
+  .reddit-game .tray-section { border-left: 0; border-top: 1px solid var(--line); padding: 11px 14px 0; }
+  .reddit-game .tray-heading { margin-bottom: 8px; }
+  .reddit-game .tray-heading h3, .reddit-game .tray-heading > span { font-size: 13px; }
+  .reddit-game .tray { gap: 5px; max-width: 490px; width: 100%; margin-inline: auto; }
+  .reddit-game .tray-slot { max-width: 60px; }
+  .reddit-game .tray-slot.filled { font-size: 24px; }
+  .reddit-game .word-builder { margin-top: 6px; min-height: 42px; }
+  .reddit-game .word-draft { font-size: 24px; }
+  .reddit-game .draft-placeholder { font-size: 12px; }
+  .reddit-game .submit-row { min-height: 48px; }
+  .reddit-game .submit-row > span { font-size: 12px; }
+  .reddit-game .submit-row .primary-button { min-height: 42px; padding: 8px 14px; font-size: 14px; }
+  .reddit-game .game-tools { margin-top: 6px; min-height: 44px; padding-block: 3px; gap: 14px; flex-wrap: nowrap; }
+  .reddit-game .tool-button { font-size: 13px; min-height: 38px; }
+  .reddit-game .daily-limit { width: auto; margin-left: auto; font-size: 11px; }
+  .reddit-game .words-card { padding: 8px 12px; gap: 10px; }
+  .reddit-game .side-heading h3 { font-size: 13px; }
+  .reddit-game .words-empty { gap: 6px; }
+  .reddit-game .words-empty p { font-size: 12px; }
+  .reddit-game .word-chip { font-size: 12px; }
+}
+/* A desktop modal can be narrow and short before the user enlarges it.
+   Put the tray beside the deck so its rows cannot squeeze the deck vertically. */
+@media (min-width: 620px) and (max-width: 899px) and (min-aspect-ratio: 1/1) {
+  .reddit-game .game-card {
+    grid-template-columns: minmax(0, 1fr) clamp(270px, 40vw, 320px);
+    grid-template-rows: 42px 46px minmax(0, 1fr) 36px 4px;
+    grid-template-areas: 'top top' 'heading tray' 'board tray' 'context tray' 'progress progress';
+  }
+  .reddit-game .board-header h2 { font-size: 22px; }
+  .reddit-game .tray-section { border-top: 0; border-left: 1px solid var(--line); padding: 14px 12px 0; }
+  .reddit-game .word-builder { min-height: 50px; margin-top: 12px; }
+  .reddit-game .submit-row { min-height: 58px; }
+  .reddit-game .game-tools { flex-wrap: wrap; min-height: 58px; margin-top: 12px; gap: 10px; }
+  .reddit-game .daily-limit { width: 100%; margin: 0; text-align: center; }
+}
+@media (max-height: 680px) {
+  .reddit-game .game-layout { grid-template-rows: minmax(0, 1fr); }
+  .reddit-game .sidebar { display: none; }
+}
+.reddit-game body.game-ended { height: auto; min-height: 100dvh; overflow-y: auto; }
+.reddit-game .game-ended .page-wrap { flex: none; }
+.reddit-game .game-ended .game-layout { display: block; height: auto; }
+.reddit-game .game-ended .daily-results { max-width: 960px; margin-inline: auto; }

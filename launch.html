@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#193c34" />
+    <title>Underword · The Daily Word Dig</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <main class="launch-card">
+      <div class="launch-brand"><img src="/favicon.svg" alt="" width="36" height="36" /><span>underword<span class="brand-period">.</span></span></div>
+      <div class="launch-intro">
+        <p class="launch-kicker">THE DAILY WORD DIG</p>
+        <h1>Good words lie beneath.</h1>
+        <p class="launch-description">Uncover layered letters. Make words.<br />Clear the deck and your tray.</p>
+      </div>
+      <div class="launch-action">
+        <button id="launch-game" type="button">Play today’s challenge</button>
+        <p class="launch-note">One daily attempt · Seven tray slots</p>
+        <p id="launch-error" role="status" hidden>Couldn’t open the game. Tap Play to try again.</p>
+      </div>
+    </main>
+    <script type="module" src="/src/client/launch.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "underword---dailydig",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": { "entry": "launch.html", "height": "tall" },
+      "game": { "entry": "index.html" }
+    }
+  },
+  "server": { "dir": "dist/server", "entry": "index.cjs" },
+  "permissions": {
+    "redis": true,
+    "reddit": { "enable": true },
+    "http": { "enable": false },
+    "payments": false,
+    "realtime": false
+  },
+  "menu": {
+    "items": [{ "label": "Create today's Underword", "location": "subreddit", "forUserType": "moderator", "endpoint": "/internal/menu/create-post" }]
+  },
+  "dev": { "subreddit": "underword___daily_dev" },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/ensure-game-post",
+    "onAppUpgrade": "/internal/triggers/ensure-game-post"
+  },
+  "scripts": { "build": "npm run build:reddit", "dev": "npm run build:reddit" }
+}
