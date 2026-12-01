@@ -12,6 +12,31 @@ Uncover a layered deck of letters, build English words, and make room in a seven
 
 Underword is designed to give Reddit communities a shared daily challenge: a few minutes of word discovery, a reason to plan ahead, and a completed time to compare with other players. Its overlapping tiles make each pick matter, because collecting a letter also reveals what lies beneath it.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/results.jpg" alt="Underword results showing completion time, words found, and daily standings" width="420">
+      <p><strong>Results — Every word adds up.</strong><br>Review your completion time, words discovered, and saved daily standing.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/gameplay.jpg" alt="Underword gameplay with GAS selected in the seven-slot letter tray" width="420">
+      <p><strong>Gameplay — Every slot counts.</strong><br>Build words from your seven-slot tray to free space and uncover more letters.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/starting-board.jpg" alt="The starting Underword board with 36 overlapping letter tiles and an empty tray" width="420">
+      <p><strong>Starting board — Your daily word dig starts here.</strong><br>Explore 36 layered letters, plan your picks, and clear the deck.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/hints.jpg" alt="An Underword hint highlighting the letters of a suggested word in the tray" width="420">
+      <p><strong>Hints — A little help for your next word.</strong><br>Hints highlight useful letters and recharge every two minutes.</p>
+    </td>
+  </tr>
+</table>
+
 ## How to play
 
 1. Pick an uncovered letter tile to move it into your tray. Covered tiles become available as you remove the layers above them.
