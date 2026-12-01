@@ -17,8 +17,8 @@ Underword is designed to give Reddit communities a shared daily challenge: a few
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/results.jpg" alt="Underword results showing completion time, words found, and daily standings" width="420">
-      <p><strong>Results — Every word adds up.</strong><br>Review your completion time, words discovered, and saved daily standing.</p>
+      <img src="docs/screenshots/starting-board.jpg" alt="The starting Underword board with 36 overlapping letter tiles and an empty tray" width="420">
+      <p><strong>Starting board — Your daily word dig starts here.</strong><br>Explore 36 layered letters, plan your picks, and clear the deck.</p>
     </td>
     <td width="50%" valign="top">
       <img src="docs/screenshots/gameplay.jpg" alt="Underword gameplay with GAS selected in the seven-slot letter tray" width="420">
@@ -27,13 +27,14 @@ Underword is designed to give Reddit communities a shared daily challenge: a few
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/starting-board.jpg" alt="The starting Underword board with 36 overlapping letter tiles and an empty tray" width="420">
-      <p><strong>Starting board — Your daily word dig starts here.</strong><br>Explore 36 layered letters, plan your picks, and clear the deck.</p>
-    </td>
-    <td width="50%" valign="top">
       <img src="docs/screenshots/hints.jpg" alt="An Underword hint highlighting the letters of a suggested word in the tray" width="420">
       <p><strong>Hints — A little help for your next word.</strong><br>Hints highlight useful letters and recharge every two minutes.</p>
     </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/results.jpg" alt="Underword results showing completion time, words found, and daily standings" width="420">
+      <p><strong>Results — Every word adds up.</strong><br>Review your completion time, words discovered, and saved daily standing.</p>
+    </td>
+    
   </tr>
 </table>
 
