@@ -24,14 +24,14 @@ Picking a letter commits it to the tray. Changing or clearing a word selection d
 
 ## Features
 
-- **One shared puzzle each UTC day:** 36 starting letters arranged in irregular, overlapping piles.
-- **One scored daily attempt per Reddit account:** finishing or failing opens the day's results and community leaderboard.
-- **A broad English dictionary:** word validity is checked only when you submit; the button does not reveal whether your selection is a word.
-- **Two undos:** each returns the latest unsubmitted letter to the deck.
-- **Recharging hints:** a hint highlights a possible word's tiles, with another available after a two-minute circular countdown.
-- **Rescue letters:** near the end, extra letters help resolve leftovers that cannot form a finishing word. These letters must also be cleared, and the seven-slot limit still applies.
-- **Desktop and mobile layouts:** the game adapts to Reddit's expanded view and available screen space.
-- **Server-checked results:** the Reddit server replays moves and checks tile access, words, tray capacity, and tool limits before saving a result.
+- **One shared puzzle each UTC day**: 36 starting letters arranged in irregular, overlapping piles.
+- **One scored daily attempt per Reddit account**: finishing or failing opens the day's results and community leaderboard.
+- **A broad English dictionary**: word validity is checked only when you submit; the button does not reveal whether your selection is a word.
+- **Two undos**: each returns the latest unsubmitted letter to the deck.
+- **Recharging hints**: a hint highlights a possible word's tiles, with another available after a two-minute circular countdown.
+- **Rescue letters**: near the end, extra letters help resolve leftovers that cannot form a finishing word. These letters must also be cleared, and the seven-slot limit still applies.
+- **Desktop and mobile layouts**: the game adapts to Reddit's expanded view and available screen space.
+- **Server-checked results**: the Reddit server replays moves and checks tile access, words, tray capacity, and tool limits before saving a result.
 
 ## Built with
 
