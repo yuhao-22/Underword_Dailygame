@@ -17,24 +17,24 @@ Underword is designed to give Reddit communities a shared daily challenge: a few
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/starting-board.jpg" alt="The starting Underword board with 36 overlapping letter tiles and an empty tray" width="420">
+      <a href="docs/screenshots/starting-board.png"><img src="docs/screenshots/starting-board.png" alt="The updated Underword desktop board with 36 overlapping letters and an empty tray beside the deck" width="420"></a>
       <p><strong>Starting board — Your daily word dig starts here.</strong><br>Explore 36 layered letters, plan your picks, and clear the deck.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/gameplay.jpg" alt="Underword gameplay with GAS selected in the seven-slot letter tray" width="420">
+      <a href="docs/screenshots/gameplay.png"><img src="docs/screenshots/gameplay.png" alt="Underword on Reddit in full-screen view with REST selected in the seven-slot letter tray" width="420"></a>
       <p><strong>Gameplay — Every slot counts.</strong><br>Build words from your seven-slot tray to free space and uncover more letters.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/hints.jpg" alt="An Underword hint highlighting the letters of a suggested word in the tray" width="420">
+      <a href="docs/screenshots/hints.png"><img src="docs/screenshots/hints.png" alt="A hint highlighting MARK in the full tray while the circular hint recharge counts down" width="420"></a>
       <p><strong>Hints — A little help for your next word.</strong><br>Hints highlight useful letters and recharge every two minutes.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/results.jpg" alt="Underword results showing completion time, words found, and daily standings" width="420">
-      <p><strong>Results — Every word adds up.</strong><br>Review your completion time, words discovered, and saved daily standing.</p>
+      <a href="docs/screenshots/results.png"><img src="docs/screenshots/results.png" alt="A completed Reddit daily challenge showing 02:38, 38 letters cleared, 10 words found, and daily rank number one" width="420"></a>
+      <p><strong>Results — Every word adds up.</strong><br>Review your completion time, words discovered, and daily rank.</p>
     </td>
-    
+
   </tr>
 </table>
 
